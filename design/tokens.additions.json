@@ -1,0 +1,21 @@
+{
+  "note": "Values the build spec defines that design/tokens.json lacks. The spec wins over the design system, so these are merged in by tool/generate_tokens.dart. Keep design/tokens.json an untouched copy.",
+  "color": [
+    { "name": "field-line", "value": { "light": "#857F93", "dark": "#5E6AA2" }, "source": "design audit 16 Nov 2026 item 7: 1px border on text inputs, >= 3:1 on bg, surface and sunk (WCAG 1.4.11). The audit's #9A94A8 / #4A5585 measured 2.4-2.7:1, so both were darkened/lightened until they pass." }
+  ],
+  "duration": [
+    { "name": "duration-pop", "value": "450ms", "source": "spec 3.6" },
+    { "name": "duration-fade-reduced", "value": "150ms", "source": "spec 3.6: fades stay under 150ms with reduced motion" }
+  ],
+  "easing": [
+    { "name": "ease-drop", "value": "cubic-bezier(0.34, 1.4, 0.64, 1)", "source": "spec 3.6" },
+    { "name": "ease-pop", "value": "cubic-bezier(0.34, 1.7, 0.64, 1)", "source": "spec 3.6" }
+  ],
+  "tilt": [
+    { "name": "tilt-ghost-back", "value": "-1.5deg", "source": "spec 3.5: People-deck ghost cards -1.5 and 2" },
+    { "name": "tilt-ghost-front", "value": "2deg", "source": "spec 3.5" }
+  ],
+  "tiltSequence": { "value": [-5, 4, -3, 3, -4, 5], "source": "spec 3.5: alternate by index in lists and grids" },
+  "avatarSizes": { "value": [28, 42, 50, 60, 76, 100], "source": "spec 3.7" },
+  "barBlur": { "value": 18, "source": "spec 3.2" }
+}

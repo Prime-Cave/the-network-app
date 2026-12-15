@@ -1,0 +1,71 @@
+name: the_network_app
+description: "The Network - a social network for university students."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Value equality for models and cubit states.
+  equatable: ^2.0.7
+  # State management (Cubit).
+  flutter_bloc: ^9.1.0
+  # Renders the SVG logo assets.
+  flutter_svg: ^2.2.3
+  # Declarative routing with auth redirects and a stateful tab shell.
+  go_router: ^17.1.0
+  # Versions below are pinned exactly (build prompt rule).
+  # Real Google sign-in; the server checks the ID token (F1).
+  google_sign_in: 7.2.0
+  # Access and refresh tokens in the Keychain / Keystore (F1).
+  flutter_secure_storage: 11.2.0
+  # Scanning someone's code (F9).
+  mobile_scanner: 7.5.0
+  # Drawing my code (F9).
+  qr_flutter: 4.1.0
+  # Profile photo and post photo (F4, F8).
+  image_picker: 1.2.3
+  # OS share sheet when no chat is picked (F5).
+  share_plus: 13.3.1
+  # Cached avatars and post photos; offline reading (section 9).
+  cached_network_image: 3.4.1
+  # Dates and plurals, ARB strings (section 9).
+  intl: 0.20.3
+  # clientId for each sent message, so retries never duplicate (F10).
+  uuid: 4.6.0
+  # Crash reporting (Phase 7). DSN comes from --dart-define, never the repo.
+  sentry_flutter: 9.30.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+
+  # Bundled, not fetched at runtime (spec 3.1: data costs, offline).
+  # Licences: assets/fonts/OFL-*.txt (SIL Open Font License 1.1).
+  fonts:
+    - family: BricolageGrotesque
+      fonts:
+        - asset: assets/fonts/BricolageGrotesque-ExtraBold.ttf
+          weight: 800
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
